@@ -14,11 +14,7 @@ ENV/
 # Streamlit
 .streamlit/secrets.toml
 
-# Model weights (keep checkpoints local; use a separate model-hosting solution if publishing)
-models/*.pt
-models/*.pth
-models/*.onnx
-models/*.engine
+
 
 # Outputs and temporary files
 runs/
