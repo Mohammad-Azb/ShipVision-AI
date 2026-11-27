@@ -9,7 +9,7 @@ The project compares two model variants, **YOLO11s** and **YOLO11m**, and provid
 
 ## 📸 Application Preview
 
-<!-- Add your application screenshots here -->
+Live deployment:https://shipvision-ai-nrvz8pudwgkk8j6qq7ubmh.streamlit.app/
 
 ### Main Dashboard
 <!-- ![ShipVision Dashboard](screenshots/dashboard.png) -->
