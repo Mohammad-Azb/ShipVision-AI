@@ -17,7 +17,9 @@ The project compares two model variants, **YOLO11s** and **YOLO11m**, and provid
 
 ### Model Comparison & Ship detection
 <!-- ![Model Comparison](screenshots/comparison.png) -->
-![Model Comparison](Comparisson.png)
+![Model Comparison](screenshots/Comparisson.png)
+
+![Ship detection](screenshots/test_case.png)
 
 ---
 
